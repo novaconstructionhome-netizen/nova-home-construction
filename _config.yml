@@ -25,3 +25,5 @@ exclude:
   - live-security-verification.json
   - dependency-security-verification.json
   - SECURITY-CHECKLIST.md
+  - SEO-LAUNCH.md
+  - seo-browser-verification.json

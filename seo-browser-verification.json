@@ -1,0 +1,98 @@
+[
+  {
+    "width": 1440,
+    "route": "",
+    "language": "en",
+    "metadataAndLayout": true
+  },
+  {
+    "width": 1440,
+    "route": "",
+    "language": "fr",
+    "metadataAndLayout": true
+  },
+  {
+    "width": 1440,
+    "route": "services/kitchen-renovations/",
+    "language": "en",
+    "metadataAndLayout": true
+  },
+  {
+    "width": 1440,
+    "route": "services/kitchen-renovations/",
+    "language": "fr",
+    "metadataAndLayout": true
+  },
+  {
+    "width": 1440,
+    "route": "services/basement-development/",
+    "language": "en",
+    "metadataAndLayout": true
+  },
+  {
+    "width": 1440,
+    "route": "services/basement-development/",
+    "language": "fr",
+    "metadataAndLayout": true
+  },
+  {
+    "width": 1440,
+    "route": "contact/",
+    "language": "en",
+    "metadataAndLayout": true
+  },
+  {
+    "width": 1440,
+    "route": "contact/",
+    "language": "fr",
+    "metadataAndLayout": true
+  },
+  {
+    "width": 390,
+    "route": "",
+    "language": "en",
+    "metadataAndLayout": true
+  },
+  {
+    "width": 390,
+    "route": "",
+    "language": "fr",
+    "metadataAndLayout": true
+  },
+  {
+    "width": 390,
+    "route": "services/kitchen-renovations/",
+    "language": "en",
+    "metadataAndLayout": true
+  },
+  {
+    "width": 390,
+    "route": "services/kitchen-renovations/",
+    "language": "fr",
+    "metadataAndLayout": true
+  },
+  {
+    "width": 390,
+    "route": "services/basement-development/",
+    "language": "en",
+    "metadataAndLayout": true
+  },
+  {
+    "width": 390,
+    "route": "services/basement-development/",
+    "language": "fr",
+    "metadataAndLayout": true
+  },
+  {
+    "width": 390,
+    "route": "contact/",
+    "language": "en",
+    "metadataAndLayout": true
+  },
+  {
+    "width": 390,
+    "route": "contact/",
+    "language": "fr",
+    "metadataAndLayout": true
+  }
+]

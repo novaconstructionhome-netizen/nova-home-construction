@@ -1,3 +1,8 @@
 User-agent: *
 Allow: /
+
+# Allow inclusion in ChatGPT search; this does not guarantee placement.
+User-agent: OAI-SearchBot
+Allow: /
+
 Sitemap: https://novahomeconstruction.ca/sitemap.xml
