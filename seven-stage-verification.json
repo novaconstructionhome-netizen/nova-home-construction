@@ -1,0 +1,132 @@
+[
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "sevenStages": true,
+    "registeredCamera": true,
+    "independentObjects": true,
+    "toolsUseMotionNotOpacity": true,
+    "englishFrench": true,
+    "counter": true,
+    "reducedMotion": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "sevenStages": true,
+    "registeredCamera": true,
+    "independentObjects": true,
+    "toolsUseMotionNotOpacity": true,
+    "englishFrench": true,
+    "counter": true,
+    "reducedMotion": true
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "sevenStages": true,
+    "registeredCamera": true,
+    "independentObjects": true,
+    "toolsUseMotionNotOpacity": true,
+    "englishFrench": true,
+    "counter": true,
+    "reducedMotion": true
+  },
+  {
+    "viewport": [
+      820,
+      1180
+    ],
+    "sevenStages": true,
+    "registeredCamera": true,
+    "independentObjects": true,
+    "toolsUseMotionNotOpacity": true,
+    "englishFrench": true,
+    "counter": true,
+    "reducedMotion": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "sevenStages": true,
+    "registeredCamera": true,
+    "independentObjects": true,
+    "toolsUseMotionNotOpacity": true,
+    "englishFrench": true,
+    "counter": true,
+    "reducedMotion": true
+  },
+  {
+    "viewport": [
+      430,
+      932
+    ],
+    "sevenStages": true,
+    "registeredCamera": true,
+    "independentObjects": true,
+    "toolsUseMotionNotOpacity": true,
+    "englishFrench": true,
+    "counter": true,
+    "reducedMotion": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "sevenStages": true,
+    "registeredCamera": true,
+    "independentObjects": true,
+    "toolsUseMotionNotOpacity": true,
+    "englishFrench": true,
+    "counter": true,
+    "reducedMotion": true
+  },
+  {
+    "viewport": [
+      375,
+      667
+    ],
+    "sevenStages": true,
+    "registeredCamera": true,
+    "independentObjects": true,
+    "toolsUseMotionNotOpacity": true,
+    "englishFrench": true,
+    "counter": true,
+    "reducedMotion": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "sevenStages": true,
+    "registeredCamera": true,
+    "independentObjects": true,
+    "toolsUseMotionNotOpacity": true,
+    "englishFrench": true,
+    "counter": true,
+    "reducedMotion": true
+  },
+  {
+    "viewport": [
+      844,
+      390
+    ],
+    "sevenStages": true,
+    "registeredCamera": true,
+    "independentObjects": true,
+    "toolsUseMotionNotOpacity": true,
+    "englishFrench": true,
+    "counter": true,
+    "reducedMotion": true
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "path": "/",
+    "status": 200,
+    "headers": {
+      "Strict-Transport-Security": null,
+      "Content-Security-Policy": null,
+      "X-Content-Type-Options": null,
+      "X-Frame-Options": null,
+      "Referrer-Policy": null
+    },
+    "javascriptSourceExposed": false
+  },
+  {
+    "path": "/.env",
+    "status": 404,
+    "headers": {
+      "Strict-Transport-Security": null,
+      "Content-Security-Policy": null,
+      "X-Content-Type-Options": null,
+      "X-Frame-Options": null,
+      "Referrer-Policy": null
+    },
+    "javascriptSourceExposed": false
+  },
+  {
+    "path": "/.git/config",
+    "status": 404,
+    "headers": {
+      "Strict-Transport-Security": null,
+      "Content-Security-Policy": null,
+      "X-Content-Type-Options": null,
+      "X-Frame-Options": null,
+      "Referrer-Policy": null
+    },
+    "javascriptSourceExposed": false
+  },
+  {
+    "path": "/backend/worker.js",
+    "status": 200,
+    "headers": {
+      "Strict-Transport-Security": null,
+      "Content-Security-Policy": null,
+      "X-Content-Type-Options": null,
+      "X-Frame-Options": null,
+      "Referrer-Policy": null
+    },
+    "javascriptSourceExposed": true
+  }
+]

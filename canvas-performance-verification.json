@@ -1,0 +1,278 @@
+{
+  "runs": [
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "stagesAndMidpoints": true,
+      "idleDrawingStops": true,
+      "toolsUnder190WorldPixels": true,
+      "portraitViews": false,
+      "englishFrench": true,
+      "reducedMotion": true,
+      "renderStats": {
+        "draws": 17,
+        "averageMs": 2.82,
+        "maxMs": 37.3
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "stagesAndMidpoints": true,
+      "idleDrawingStops": true,
+      "toolsUnder190WorldPixels": true,
+      "portraitViews": false,
+      "englishFrench": true,
+      "reducedMotion": true,
+      "renderStats": {
+        "draws": 17,
+        "averageMs": 1.04,
+        "maxMs": 6.4
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "stagesAndMidpoints": true,
+      "idleDrawingStops": true,
+      "toolsUnder190WorldPixels": true,
+      "portraitViews": false,
+      "englishFrench": true,
+      "reducedMotion": true,
+      "renderStats": {
+        "draws": 17,
+        "averageMs": 0.74,
+        "maxMs": 3.1
+      }
+    },
+    {
+      "viewport": [
+        820,
+        1180
+      ],
+      "stagesAndMidpoints": true,
+      "idleDrawingStops": true,
+      "toolsUnder190WorldPixels": true,
+      "portraitViews": true,
+      "englishFrench": true,
+      "reducedMotion": true,
+      "renderStats": {
+        "draws": 20,
+        "averageMs": 0.84,
+        "maxMs": 4.4
+      }
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "stagesAndMidpoints": true,
+      "idleDrawingStops": true,
+      "toolsUnder190WorldPixels": true,
+      "portraitViews": true,
+      "englishFrench": true,
+      "reducedMotion": true,
+      "renderStats": {
+        "draws": 19,
+        "averageMs": 0.61,
+        "maxMs": 2.6
+      }
+    },
+    {
+      "viewport": [
+        430,
+        932
+      ],
+      "stagesAndMidpoints": true,
+      "idleDrawingStops": true,
+      "toolsUnder190WorldPixels": true,
+      "portraitViews": true,
+      "englishFrench": true,
+      "reducedMotion": true,
+      "renderStats": {
+        "draws": 20,
+        "averageMs": 0.55,
+        "maxMs": 2.3
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "stagesAndMidpoints": true,
+      "idleDrawingStops": true,
+      "toolsUnder190WorldPixels": true,
+      "portraitViews": true,
+      "englishFrench": true,
+      "reducedMotion": true,
+      "renderStats": {
+        "draws": 19,
+        "averageMs": 0.84,
+        "maxMs": 2.8
+      }
+    },
+    {
+      "viewport": [
+        375,
+        667
+      ],
+      "stagesAndMidpoints": true,
+      "idleDrawingStops": true,
+      "toolsUnder190WorldPixels": true,
+      "portraitViews": true,
+      "englishFrench": true,
+      "reducedMotion": true,
+      "renderStats": {
+        "draws": 19,
+        "averageMs": 0.64,
+        "maxMs": 1.7
+      }
+    },
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "stagesAndMidpoints": true,
+      "idleDrawingStops": true,
+      "toolsUnder190WorldPixels": true,
+      "portraitViews": true,
+      "englishFrench": true,
+      "reducedMotion": true,
+      "renderStats": {
+        "draws": 20,
+        "averageMs": 0.69,
+        "maxMs": 3.1
+      }
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "stagesAndMidpoints": true,
+      "idleDrawingStops": true,
+      "toolsUnder190WorldPixels": true,
+      "portraitViews": false,
+      "englishFrench": true,
+      "reducedMotion": true,
+      "renderStats": {
+        "draws": 17,
+        "averageMs": 1.19,
+        "maxMs": 3.6
+      }
+    }
+  ],
+  "performance": {
+    "freshPagesWithoutCanvasReadback": [
+      {
+        "viewport": [
+          1440,
+          900
+        ],
+        "cpuSlowdown": 1,
+        "medianFrameIntervalMs": 19.2,
+        "p90FrameIntervalMs": 33,
+        "renderStats": {
+          "draws": 60,
+          "averageMs": 0.94,
+          "maxMs": 24.1
+        }
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "cpuSlowdown": 1,
+        "medianFrameIntervalMs": 16.6,
+        "p90FrameIntervalMs": 18.6,
+        "renderStats": {
+          "draws": 60,
+          "averageMs": 0.32,
+          "maxMs": 4.1
+        }
+      },
+      {
+        "viewport": [
+          1440,
+          900
+        ],
+        "cpuSlowdown": 4,
+        "medianFrameIntervalMs": 75.8,
+        "p90FrameIntervalMs": 123,
+        "renderStats": {
+          "draws": 60,
+          "averageMs": 2.62,
+          "maxMs": 13.8
+        }
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "cpuSlowdown": 4,
+        "medianFrameIntervalMs": 23.2,
+        "p90FrameIntervalMs": 63.8,
+        "renderStats": {
+          "draws": 60,
+          "averageMs": 1.89,
+          "maxMs": 22.4
+        }
+      }
+    ],
+    "physicalDevicesTested": false,
+    "timberPixelsUnchangedAtFourProgressPositions": true
+  },
+  "emulatedTouchDevices": [
+    "iPhone 13",
+    "Pixel 7"
+  ],
+  "projectionAssumptions": {
+    "eyeHeightMetres": 1.52,
+    "focalLengthPixels": 1024,
+    "floorHorizonPixelY": 420,
+    "toolDimensionsMetres": {
+      "nailerAndHose": 0.52,
+      "timberOffcuts": 0.65,
+      "pipesAndWrench": 0.55,
+      "tote": 0.35,
+      "plasterBucket": 0.32,
+      "workLight": 0.34,
+      "drillAndLevel": 0.7,
+      "vacuum": 0.55
+    }
+  },
+  "projectionAspectChecks": {
+    "flatToolsLieOnFloor": true,
+    "bucketRetainsVerticalHeight": true,
+    "checkedViewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        320,
+        568
+      ]
+    ]
+  },
+  "existingPageSmokeChecks": [
+    "services/",
+    "contact/",
+    "free-estimate/"
+  ]
+}

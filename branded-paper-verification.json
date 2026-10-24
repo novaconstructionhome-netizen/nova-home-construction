@@ -1,0 +1,1395 @@
+{
+  "physicalDevicesTested": false,
+  "hero": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "paperOnlyAtDrywall": true,
+      "paperRollsDuringFourToFive": true,
+      "laterFloorClear": true,
+      "referenceEquipment": true
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "paperOnlyAtDrywall": true,
+      "paperRollsDuringFourToFive": true,
+      "laterFloorClear": true,
+      "referenceEquipment": true
+    },
+    {
+      "viewport": [
+        820,
+        1180
+      ],
+      "paperOnlyAtDrywall": true,
+      "paperRollsDuringFourToFive": true,
+      "laterFloorClear": true,
+      "referenceEquipment": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "paperOnlyAtDrywall": true,
+      "paperRollsDuringFourToFive": true,
+      "laterFloorClear": true,
+      "referenceEquipment": true
+    },
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "paperOnlyAtDrywall": true,
+      "paperRollsDuringFourToFive": true,
+      "laterFloorClear": true,
+      "referenceEquipment": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "paperOnlyAtDrywall": true,
+      "paperRollsDuringFourToFive": true,
+      "laterFloorClear": true,
+      "referenceEquipment": true
+    }
+  ],
+  "footer": [
+    {
+      "page": "404.html",
+      "width": 1440,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "404.html",
+      "width": 1440,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "index.html",
+      "width": 1440,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "index.html",
+      "width": 1440,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "service-areas/index.html",
+      "width": 1440,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "service-areas/index.html",
+      "width": 1440,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/index.html",
+      "width": 1440,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/index.html",
+      "width": 1440,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "contact/index.html",
+      "width": 1440,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "contact/index.html",
+      "width": 1440,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "cookie-policy/index.html",
+      "width": 1440,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "cookie-policy/index.html",
+      "width": 1440,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "why-choose-us/index.html",
+      "width": 1440,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "why-choose-us/index.html",
+      "width": 1440,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "terms-and-conditions/index.html",
+      "width": 1440,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "terms-and-conditions/index.html",
+      "width": 1440,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "projects/index.html",
+      "width": 1440,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "projects/index.html",
+      "width": 1440,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "privacy-policy/index.html",
+      "width": 1440,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "privacy-policy/index.html",
+      "width": 1440,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "reviews/index.html",
+      "width": 1440,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "reviews/index.html",
+      "width": 1440,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "about/index.html",
+      "width": 1440,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "about/index.html",
+      "width": 1440,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "free-estimate/index.html",
+      "width": 1440,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "free-estimate/index.html",
+      "width": 1440,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "our-process/index.html",
+      "width": 1440,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "our-process/index.html",
+      "width": 1440,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/basement-development/index.html",
+      "width": 1440,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/basement-development/index.html",
+      "width": 1440,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/painting/index.html",
+      "width": 1440,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/painting/index.html",
+      "width": 1440,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/decks/index.html",
+      "width": 1440,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/decks/index.html",
+      "width": 1440,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/fences/index.html",
+      "width": 1440,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/fences/index.html",
+      "width": 1440,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/kitchen-renovations/index.html",
+      "width": 1440,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/kitchen-renovations/index.html",
+      "width": 1440,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/doors/index.html",
+      "width": 1440,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/doors/index.html",
+      "width": 1440,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/bathroom-renovations/index.html",
+      "width": 1440,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/bathroom-renovations/index.html",
+      "width": 1440,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/flooring/index.html",
+      "width": 1440,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/flooring/index.html",
+      "width": 1440,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "404.html",
+      "width": 1024,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "404.html",
+      "width": 1024,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "index.html",
+      "width": 1024,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "index.html",
+      "width": 1024,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "service-areas/index.html",
+      "width": 1024,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "service-areas/index.html",
+      "width": 1024,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/index.html",
+      "width": 1024,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/index.html",
+      "width": 1024,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "contact/index.html",
+      "width": 1024,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "contact/index.html",
+      "width": 1024,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "cookie-policy/index.html",
+      "width": 1024,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "cookie-policy/index.html",
+      "width": 1024,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "why-choose-us/index.html",
+      "width": 1024,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "why-choose-us/index.html",
+      "width": 1024,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "terms-and-conditions/index.html",
+      "width": 1024,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "terms-and-conditions/index.html",
+      "width": 1024,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "projects/index.html",
+      "width": 1024,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "projects/index.html",
+      "width": 1024,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "privacy-policy/index.html",
+      "width": 1024,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "privacy-policy/index.html",
+      "width": 1024,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "reviews/index.html",
+      "width": 1024,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "reviews/index.html",
+      "width": 1024,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "about/index.html",
+      "width": 1024,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "about/index.html",
+      "width": 1024,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "free-estimate/index.html",
+      "width": 1024,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "free-estimate/index.html",
+      "width": 1024,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "our-process/index.html",
+      "width": 1024,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "our-process/index.html",
+      "width": 1024,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/basement-development/index.html",
+      "width": 1024,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/basement-development/index.html",
+      "width": 1024,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/painting/index.html",
+      "width": 1024,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/painting/index.html",
+      "width": 1024,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/decks/index.html",
+      "width": 1024,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/decks/index.html",
+      "width": 1024,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/fences/index.html",
+      "width": 1024,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/fences/index.html",
+      "width": 1024,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/kitchen-renovations/index.html",
+      "width": 1024,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/kitchen-renovations/index.html",
+      "width": 1024,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/doors/index.html",
+      "width": 1024,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/doors/index.html",
+      "width": 1024,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/bathroom-renovations/index.html",
+      "width": 1024,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/bathroom-renovations/index.html",
+      "width": 1024,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/flooring/index.html",
+      "width": 1024,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/flooring/index.html",
+      "width": 1024,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "404.html",
+      "width": 650,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "404.html",
+      "width": 650,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "index.html",
+      "width": 650,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "index.html",
+      "width": 650,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "service-areas/index.html",
+      "width": 650,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "service-areas/index.html",
+      "width": 650,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/index.html",
+      "width": 650,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/index.html",
+      "width": 650,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "contact/index.html",
+      "width": 650,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "contact/index.html",
+      "width": 650,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "cookie-policy/index.html",
+      "width": 650,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "cookie-policy/index.html",
+      "width": 650,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "why-choose-us/index.html",
+      "width": 650,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "why-choose-us/index.html",
+      "width": 650,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "terms-and-conditions/index.html",
+      "width": 650,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "terms-and-conditions/index.html",
+      "width": 650,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "projects/index.html",
+      "width": 650,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "projects/index.html",
+      "width": 650,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "privacy-policy/index.html",
+      "width": 650,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "privacy-policy/index.html",
+      "width": 650,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "reviews/index.html",
+      "width": 650,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "reviews/index.html",
+      "width": 650,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "about/index.html",
+      "width": 650,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "about/index.html",
+      "width": 650,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "free-estimate/index.html",
+      "width": 650,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "free-estimate/index.html",
+      "width": 650,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "our-process/index.html",
+      "width": 650,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "our-process/index.html",
+      "width": 650,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/basement-development/index.html",
+      "width": 650,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/basement-development/index.html",
+      "width": 650,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/painting/index.html",
+      "width": 650,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/painting/index.html",
+      "width": 650,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/decks/index.html",
+      "width": 650,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/decks/index.html",
+      "width": 650,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/fences/index.html",
+      "width": 650,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/fences/index.html",
+      "width": 650,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/kitchen-renovations/index.html",
+      "width": 650,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/kitchen-renovations/index.html",
+      "width": 650,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/doors/index.html",
+      "width": 650,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/doors/index.html",
+      "width": 650,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/bathroom-renovations/index.html",
+      "width": 650,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/bathroom-renovations/index.html",
+      "width": 650,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/flooring/index.html",
+      "width": 650,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/flooring/index.html",
+      "width": 650,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "404.html",
+      "width": 390,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "404.html",
+      "width": 390,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "index.html",
+      "width": 390,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "index.html",
+      "width": 390,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "service-areas/index.html",
+      "width": 390,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "service-areas/index.html",
+      "width": 390,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/index.html",
+      "width": 390,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/index.html",
+      "width": 390,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "contact/index.html",
+      "width": 390,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "contact/index.html",
+      "width": 390,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "cookie-policy/index.html",
+      "width": 390,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "cookie-policy/index.html",
+      "width": 390,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "why-choose-us/index.html",
+      "width": 390,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "why-choose-us/index.html",
+      "width": 390,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "terms-and-conditions/index.html",
+      "width": 390,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "terms-and-conditions/index.html",
+      "width": 390,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "projects/index.html",
+      "width": 390,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "projects/index.html",
+      "width": 390,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "privacy-policy/index.html",
+      "width": 390,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "privacy-policy/index.html",
+      "width": 390,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "reviews/index.html",
+      "width": 390,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "reviews/index.html",
+      "width": 390,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "about/index.html",
+      "width": 390,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "about/index.html",
+      "width": 390,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "free-estimate/index.html",
+      "width": 390,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "free-estimate/index.html",
+      "width": 390,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "our-process/index.html",
+      "width": 390,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "our-process/index.html",
+      "width": 390,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/basement-development/index.html",
+      "width": 390,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/basement-development/index.html",
+      "width": 390,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/painting/index.html",
+      "width": 390,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/painting/index.html",
+      "width": 390,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/decks/index.html",
+      "width": 390,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/decks/index.html",
+      "width": 390,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/fences/index.html",
+      "width": 390,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/fences/index.html",
+      "width": 390,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/kitchen-renovations/index.html",
+      "width": 390,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/kitchen-renovations/index.html",
+      "width": 390,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/doors/index.html",
+      "width": 390,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/doors/index.html",
+      "width": 390,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/bathroom-renovations/index.html",
+      "width": 390,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/bathroom-renovations/index.html",
+      "width": 390,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/flooring/index.html",
+      "width": 390,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/flooring/index.html",
+      "width": 390,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "404.html",
+      "width": 320,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "404.html",
+      "width": 320,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "index.html",
+      "width": 320,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "index.html",
+      "width": 320,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "service-areas/index.html",
+      "width": 320,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "service-areas/index.html",
+      "width": 320,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/index.html",
+      "width": 320,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/index.html",
+      "width": 320,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "contact/index.html",
+      "width": 320,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "contact/index.html",
+      "width": 320,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "cookie-policy/index.html",
+      "width": 320,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "cookie-policy/index.html",
+      "width": 320,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "why-choose-us/index.html",
+      "width": 320,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "why-choose-us/index.html",
+      "width": 320,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "terms-and-conditions/index.html",
+      "width": 320,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "terms-and-conditions/index.html",
+      "width": 320,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "projects/index.html",
+      "width": 320,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "projects/index.html",
+      "width": 320,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "privacy-policy/index.html",
+      "width": 320,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "privacy-policy/index.html",
+      "width": 320,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "reviews/index.html",
+      "width": 320,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "reviews/index.html",
+      "width": 320,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "about/index.html",
+      "width": 320,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "about/index.html",
+      "width": 320,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "free-estimate/index.html",
+      "width": 320,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "free-estimate/index.html",
+      "width": 320,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "our-process/index.html",
+      "width": 320,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "our-process/index.html",
+      "width": 320,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/basement-development/index.html",
+      "width": 320,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/basement-development/index.html",
+      "width": 320,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/painting/index.html",
+      "width": 320,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/painting/index.html",
+      "width": 320,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/decks/index.html",
+      "width": 320,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/decks/index.html",
+      "width": 320,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/fences/index.html",
+      "width": 320,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/fences/index.html",
+      "width": 320,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/kitchen-renovations/index.html",
+      "width": 320,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/kitchen-renovations/index.html",
+      "width": 320,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/doors/index.html",
+      "width": 320,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/doors/index.html",
+      "width": 320,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/bathroom-renovations/index.html",
+      "width": 320,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/bathroom-renovations/index.html",
+      "width": 320,
+      "language": "fr",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/flooring/index.html",
+      "width": 320,
+      "language": "en",
+      "singleLineContacts": true
+    },
+    {
+      "page": "services/flooring/index.html",
+      "width": 320,
+      "language": "fr",
+      "singleLineContacts": true
+    }
+  ],
+  "finalDetails": {
+    "desktopAndPhone": true,
+    "bathroomFloorProtected": true,
+    "paperAbsentFromStageFive": true,
+    "illustrativeExamples": 15,
+    "pauseAndReducedMotion": true,
+    "duplicateReviewAnchorFixed": true
+  }
+}

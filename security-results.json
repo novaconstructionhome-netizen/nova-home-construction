@@ -1,0 +1,10 @@
+{
+  "history_text_blobs_scanned": 319,
+  "recognized_secret_findings": [],
+  "image_gps_scan": {
+    "images_checked": 66,
+    "findings": 0
+  },
+  "optional_backend_mocked_tests_passed": 6,
+  "source_and_history_scan_passed": true
+}

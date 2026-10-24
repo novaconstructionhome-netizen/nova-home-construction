@@ -1,0 +1,27 @@
+# GitHub Pages/Jekyll: publish the website, not server source or audit records.
+exclude:
+  - node_modules
+  - backend
+  - ops
+  - .github
+  - README.md
+  - SECURITY-AND-PRIVACY.md
+  - SECURITY-REVIEW.md
+  - LEGAL-REVIEW-BEFORE-PUBLICATION.md
+  - photo-selection.json
+  - verification.json
+  - responsive-verification.json
+  - security-results.json
+  - device-verification.json
+  - public-build
+  - branded-paper-performance.json
+  - branded-paper-verification.json
+  - canvas-performance-verification.json
+  - reference-footer-verification.json
+  - rich-scene-verification.json
+  - seven-stage-verification.json
+  - tool-lighting-verification.json
+  - exact-reviews-verification.json
+  - live-security-verification.json
+  - dependency-security-verification.json
+  - SECURITY-CHECKLIST.md

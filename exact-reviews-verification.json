@@ -1,0 +1,42 @@
+[
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "language": "en",
+    "exactComments": 15,
+    "disclosureExact": true,
+    "pauseWorks": true
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "language": "fr",
+    "exactComments": 15,
+    "disclosureExact": true,
+    "pauseWorks": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "language": "en",
+    "exactComments": 15,
+    "disclosureExact": true,
+    "pauseWorks": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "language": "fr",
+    "exactComments": 15,
+    "disclosureExact": true,
+    "pauseWorks": true
+  }
+]

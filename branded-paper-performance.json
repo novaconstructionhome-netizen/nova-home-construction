@@ -1,0 +1,61 @@
+{
+  "physicalDevicesTested": false,
+  "results": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "cpuSlowdown": 1,
+      "medianFrameIntervalMs": 23.2,
+      "p90FrameIntervalMs": 39,
+      "renderStats": {
+        "draws": 60,
+        "averageMs": 1.12,
+        "maxMs": 25
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "cpuSlowdown": 1,
+      "medianFrameIntervalMs": 16.7,
+      "p90FrameIntervalMs": 20.6,
+      "renderStats": {
+        "draws": 60,
+        "averageMs": 0.48,
+        "maxMs": 3.5
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "cpuSlowdown": 4,
+      "medianFrameIntervalMs": 121.8,
+      "p90FrameIntervalMs": 252.4,
+      "renderStats": {
+        "draws": 60,
+        "averageMs": 4.49,
+        "maxMs": 24
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "cpuSlowdown": 4,
+      "medianFrameIntervalMs": 30.8,
+      "p90FrameIntervalMs": 81.5,
+      "renderStats": {
+        "draws": 60,
+        "averageMs": 2.38,
+        "maxMs": 42
+      }
+    }
+  ]
+}

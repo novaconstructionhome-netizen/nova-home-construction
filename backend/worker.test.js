@@ -7,3 +7,15 @@ test('origin rejection and missing configuration',async()=>{assert.equal((await 
 test('validation rejects incomplete and header-injection inputs',async()=>{for(const data of [{email:'bad'},{name:'X\r\nBcc:bad'},{service:'Unknown'},{description:''},{website:'spam'}])assert.equal((await worker.fetch(req(data),setup())).status,400)});
 test('signature validation',()=>{assert.equal(imageType(new Uint8Array([137,80,78,71,13,10,26,10])),'image/png');assert.equal(imageType(new TextEncoder().encode('<script>bad</script>')),'')});
 test('provider acceptance, replay, rejection, captcha, upload and rate limits',async()=>{const original=global.fetch;let providerCalls=0;global.fetch=async(url,options)=>{if(url.includes('turnstile'))return Response.json({success:true,hostname:'novahomeconstruction.ca',action:'estimate'});providerCalls++;const b=JSON.parse(options.body);assert.equal(b.to[0],'info@novahomeconstruction.ca');assert.equal(b.reply_to,'test@example.com');assert(b.subject.includes('Test Person'));assert(b.text.includes('Submitted:'));return Response.json({id:'accepted'})};try{const env=setup();assert.equal((await worker.fetch(req(),env)).status,200);assert.equal((await worker.fetch(req(),env)).status,200);assert.equal(providerCalls,1);assert.equal((await worker.fetch(req({description:'Changed'}),env)).status,409);assert.equal((await worker.fetch(req({},new Blob(['invalid'],{type:'image/png'})),setup())).status,400);for(let i=0;i<6;i++)await worker.fetch(req({email:'bad'}),env);assert.equal((await worker.fetch(req(),env)).status,429);global.fetch=async url=>url.includes('turnstile')?Response.json({success:true,hostname:'novahomeconstruction.ca',action:'estimate'}):Response.json({error:'failed'},{status:500});assert.equal((await worker.fetch(req(),setup())).status,502);global.fetch=async()=>Response.json({success:false});assert.equal((await worker.fetch(req(),setup())).status,400)}finally{global.fetch=original}});
+test('rejects unsupported media, missing body, malformed request IDs and oversized CAPTCHA tokens',async()=>{
+ const env=setup();
+ assert.equal((await worker.fetch(new Request(origin,{method:'POST',headers:{Origin:origin,'Content-Type':'text/plain'},body:'x'}),env)).status,415);
+ assert.equal((await worker.fetch(new Request(origin,{method:'POST',headers:{Origin:origin}}),env)).status,400);
+ assert.equal((await worker.fetch(req({requestId:'------------------------------------'}),setup())).status,400);
+ assert.equal((await worker.fetch(req({token:'x'.repeat(2049)}),setup())).status,400);
+});
+test('bounds streamed request bodies even when Content-Length is missing',async()=>{
+ const stream=new ReadableStream({start(controller){controller.enqueue(new Uint8Array(7*1024*1024+1));controller.close()}});
+ const request=new Request(origin,{method:'POST',duplex:'half',headers:{Origin:origin,'CF-Connecting-IP':'192.0.2.1','Content-Type':'multipart/form-data; boundary=test'},body:stream});
+ assert.equal((await worker.fetch(request,setup())).status,413);
+});

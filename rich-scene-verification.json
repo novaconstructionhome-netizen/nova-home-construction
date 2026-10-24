@@ -1,0 +1,149 @@
+{
+  "physicalDevicesTested": false,
+  "runs": [
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "fullViewport": true,
+      "largerTradeSets": true,
+      "fullLengthLumber": true,
+      "paperUnrollAndPack": true,
+      "closingTitlePlacement": true,
+      "englishFrench": true,
+      "reducedMotion": true,
+      "idleStops": true
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "fullViewport": true,
+      "largerTradeSets": true,
+      "fullLengthLumber": true,
+      "paperUnrollAndPack": true,
+      "closingTitlePlacement": true,
+      "englishFrench": true,
+      "reducedMotion": true,
+      "idleStops": true
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "fullViewport": true,
+      "largerTradeSets": true,
+      "fullLengthLumber": true,
+      "paperUnrollAndPack": true,
+      "closingTitlePlacement": true,
+      "englishFrench": true,
+      "reducedMotion": true,
+      "idleStops": true
+    },
+    {
+      "viewport": [
+        820,
+        1180
+      ],
+      "fullViewport": true,
+      "largerTradeSets": true,
+      "fullLengthLumber": true,
+      "paperUnrollAndPack": true,
+      "closingTitlePlacement": true,
+      "englishFrench": true,
+      "reducedMotion": true,
+      "idleStops": true
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "fullViewport": true,
+      "largerTradeSets": true,
+      "fullLengthLumber": true,
+      "paperUnrollAndPack": true,
+      "closingTitlePlacement": true,
+      "englishFrench": true,
+      "reducedMotion": true,
+      "idleStops": true
+    },
+    {
+      "viewport": [
+        430,
+        932
+      ],
+      "fullViewport": true,
+      "largerTradeSets": true,
+      "fullLengthLumber": true,
+      "paperUnrollAndPack": true,
+      "closingTitlePlacement": true,
+      "englishFrench": true,
+      "reducedMotion": true,
+      "idleStops": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "fullViewport": true,
+      "largerTradeSets": true,
+      "fullLengthLumber": true,
+      "paperUnrollAndPack": true,
+      "closingTitlePlacement": true,
+      "englishFrench": true,
+      "reducedMotion": true,
+      "idleStops": true
+    },
+    {
+      "viewport": [
+        375,
+        667
+      ],
+      "fullViewport": true,
+      "largerTradeSets": true,
+      "fullLengthLumber": true,
+      "paperUnrollAndPack": true,
+      "closingTitlePlacement": true,
+      "englishFrench": true,
+      "reducedMotion": true,
+      "idleStops": true
+    },
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "fullViewport": true,
+      "largerTradeSets": true,
+      "fullLengthLumber": true,
+      "paperUnrollAndPack": true,
+      "closingTitlePlacement": true,
+      "englishFrench": true,
+      "reducedMotion": true,
+      "idleStops": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "fullViewport": true,
+      "largerTradeSets": true,
+      "fullLengthLumber": true,
+      "paperUnrollAndPack": true,
+      "closingTitlePlacement": true,
+      "englishFrench": true,
+      "reducedMotion": true,
+      "idleStops": true
+    }
+  ],
+  "emulatedTouchDevices": [
+    "iPhone 13",
+    "Pixel 7"
+  ]
+}

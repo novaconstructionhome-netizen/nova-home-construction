@@ -1,0 +1,612 @@
+{
+  "pages": [
+    "404.html",
+    "index.html",
+    "service-areas/index.html",
+    "services/index.html",
+    "contact/index.html",
+    "cookie-policy/index.html",
+    "why-choose-us/index.html",
+    "terms-and-conditions/index.html",
+    "projects/index.html",
+    "privacy-policy/index.html",
+    "reviews/index.html",
+    "about/index.html",
+    "free-estimate/index.html",
+    "our-process/index.html",
+    "services/basement-development/index.html",
+    "services/painting/index.html",
+    "services/decks/index.html",
+    "services/fences/index.html",
+    "services/kitchen-renovations/index.html",
+    "services/doors/index.html",
+    "services/bathroom-renovations/index.html",
+    "services/flooring/index.html"
+  ],
+  "runs": [
+    {
+      "page": "404.html",
+      "width": 1440,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "404.html",
+      "width": 1440,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "index.html",
+      "width": 1440,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "index.html",
+      "width": 1440,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "service-areas/index.html",
+      "width": 1440,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "service-areas/index.html",
+      "width": 1440,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "services/index.html",
+      "width": 1440,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "services/index.html",
+      "width": 1440,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "contact/index.html",
+      "width": 1440,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "contact/index.html",
+      "width": 1440,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "cookie-policy/index.html",
+      "width": 1440,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "cookie-policy/index.html",
+      "width": 1440,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "why-choose-us/index.html",
+      "width": 1440,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "why-choose-us/index.html",
+      "width": 1440,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "terms-and-conditions/index.html",
+      "width": 1440,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "terms-and-conditions/index.html",
+      "width": 1440,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "projects/index.html",
+      "width": 1440,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "projects/index.html",
+      "width": 1440,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "privacy-policy/index.html",
+      "width": 1440,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "privacy-policy/index.html",
+      "width": 1440,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "reviews/index.html",
+      "width": 1440,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "reviews/index.html",
+      "width": 1440,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "about/index.html",
+      "width": 1440,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "about/index.html",
+      "width": 1440,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "free-estimate/index.html",
+      "width": 1440,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "free-estimate/index.html",
+      "width": 1440,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "our-process/index.html",
+      "width": 1440,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "our-process/index.html",
+      "width": 1440,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "services/basement-development/index.html",
+      "width": 1440,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "services/basement-development/index.html",
+      "width": 1440,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "services/painting/index.html",
+      "width": 1440,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "services/painting/index.html",
+      "width": 1440,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "services/decks/index.html",
+      "width": 1440,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "services/decks/index.html",
+      "width": 1440,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "services/fences/index.html",
+      "width": 1440,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "services/fences/index.html",
+      "width": 1440,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "services/kitchen-renovations/index.html",
+      "width": 1440,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "services/kitchen-renovations/index.html",
+      "width": 1440,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "services/doors/index.html",
+      "width": 1440,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "services/doors/index.html",
+      "width": 1440,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "services/bathroom-renovations/index.html",
+      "width": 1440,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "services/bathroom-renovations/index.html",
+      "width": 1440,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "services/flooring/index.html",
+      "width": 1440,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "services/flooring/index.html",
+      "width": 1440,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "404.html",
+      "width": 390,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "404.html",
+      "width": 390,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "index.html",
+      "width": 390,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "index.html",
+      "width": 390,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "service-areas/index.html",
+      "width": 390,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "service-areas/index.html",
+      "width": 390,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "services/index.html",
+      "width": 390,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "services/index.html",
+      "width": 390,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "contact/index.html",
+      "width": 390,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "contact/index.html",
+      "width": 390,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "cookie-policy/index.html",
+      "width": 390,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "cookie-policy/index.html",
+      "width": 390,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "why-choose-us/index.html",
+      "width": 390,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "why-choose-us/index.html",
+      "width": 390,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "terms-and-conditions/index.html",
+      "width": 390,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "terms-and-conditions/index.html",
+      "width": 390,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "projects/index.html",
+      "width": 390,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "projects/index.html",
+      "width": 390,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "privacy-policy/index.html",
+      "width": 390,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "privacy-policy/index.html",
+      "width": 390,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "reviews/index.html",
+      "width": 390,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "reviews/index.html",
+      "width": 390,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "about/index.html",
+      "width": 390,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "about/index.html",
+      "width": 390,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "free-estimate/index.html",
+      "width": 390,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "free-estimate/index.html",
+      "width": 390,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "our-process/index.html",
+      "width": 390,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "our-process/index.html",
+      "width": 390,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "services/basement-development/index.html",
+      "width": 390,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "services/basement-development/index.html",
+      "width": 390,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "services/painting/index.html",
+      "width": 390,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "services/painting/index.html",
+      "width": 390,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "services/decks/index.html",
+      "width": 390,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "services/decks/index.html",
+      "width": 390,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "services/fences/index.html",
+      "width": 390,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "services/fences/index.html",
+      "width": 390,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "services/kitchen-renovations/index.html",
+      "width": 390,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "services/kitchen-renovations/index.html",
+      "width": 390,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "services/doors/index.html",
+      "width": 390,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "services/doors/index.html",
+      "width": 390,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "services/bathroom-renovations/index.html",
+      "width": 390,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "services/bathroom-renovations/index.html",
+      "width": 390,
+      "language": "fr",
+      "passed": true
+    },
+    {
+      "page": "services/flooring/index.html",
+      "width": 390,
+      "language": "en",
+      "passed": true
+    },
+    {
+      "page": "services/flooring/index.html",
+      "width": 390,
+      "language": "fr",
+      "passed": true
+    }
+  ],
+  "viewports": [
+    [
+      1920,
+      1080
+    ],
+    [
+      1440,
+      900
+    ],
+    [
+      1024,
+      768
+    ],
+    [
+      820,
+      1180
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      430,
+      932
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      375,
+      667
+    ],
+    [
+      320,
+      568
+    ],
+    [
+      844,
+      390
+    ]
+  ],
+  "six_stage_tool_cleanup_counters_reduced_motion": "passed",
+  "form_fallback_en_fr": "passed",
+  "pointer_interaction": "passed",
+  "browser": "Chromium headless",
+  "physical_devices_tested": false,
+  "compatibility_redirects_hashed_csp": {
+    "checked": 18,
+    "query_and_fragment_preserved": true,
+    "passed": true
+  },
+  "recognized_secret_scan": {
+    "historical_text_blobs": 263,
+    "findings": 0
+  }
+}

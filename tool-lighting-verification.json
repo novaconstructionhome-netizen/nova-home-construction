@@ -1,0 +1,90 @@
+[
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "fullScreen": true,
+    "sixStages": true,
+    "opaqueCleanup": true,
+    "reducedMotion": true,
+    "errors": []
+  },
+  {
+    "viewport": [
+      1024,
+      768
+    ],
+    "fullScreen": true,
+    "sixStages": true,
+    "opaqueCleanup": true,
+    "reducedMotion": true,
+    "errors": []
+  },
+  {
+    "viewport": [
+      820,
+      1180
+    ],
+    "fullScreen": true,
+    "sixStages": true,
+    "opaqueCleanup": true,
+    "reducedMotion": true,
+    "errors": []
+  },
+  {
+    "viewport": [
+      430,
+      932
+    ],
+    "fullScreen": true,
+    "sixStages": true,
+    "opaqueCleanup": true,
+    "reducedMotion": true,
+    "errors": []
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "fullScreen": true,
+    "sixStages": true,
+    "opaqueCleanup": true,
+    "reducedMotion": true,
+    "errors": []
+  },
+  {
+    "viewport": [
+      375,
+      667
+    ],
+    "fullScreen": true,
+    "sixStages": true,
+    "opaqueCleanup": true,
+    "reducedMotion": true,
+    "errors": []
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "fullScreen": true,
+    "sixStages": true,
+    "opaqueCleanup": true,
+    "reducedMotion": true,
+    "errors": []
+  },
+  {
+    "viewport": [
+      844,
+      390
+    ],
+    "fullScreen": true,
+    "sixStages": true,
+    "opaqueCleanup": true,
+    "reducedMotion": true,
+    "errors": []
+  }
+]

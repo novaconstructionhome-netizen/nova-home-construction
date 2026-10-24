@@ -8,7 +8,7 @@
   function render(){
     scheduled=false;
     const max=document.documentElement.scrollHeight-innerHeight;
-    document.documentElement.style.setProperty('--read',max>0?clamp(scrollY/max):0);
+    if(!document.body.classList.contains('nova-atelier'))document.documentElement.style.setProperty('--read',max>0?clamp(scrollY/max):0);
     if(scene&&!reduced.matches){const rect=scene.getBoundingClientRect();if(rect.bottom>=0&&rect.top<=innerHeight){const p=clamp(-rect.top/Math.max(1,rect.height-innerHeight));scene.style.setProperty('--scene',p.toFixed(4));scene.style.setProperty('--wipe',clamp((p-.18)/.64).toFixed(4));}}
     articles.forEach(a=>{const r=a.getBoundingClientRect();a.classList.toggle('is-current',r.top<innerHeight*.65&&r.bottom>innerHeight*.35)});
   }
