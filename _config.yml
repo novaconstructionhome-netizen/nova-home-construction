@@ -32,3 +32,5 @@ exclude:
   - FORM-ACTIVATION.md
   - WEBSITE-UPDATE-NOTES.md
   - navigation-form-verification.json
+  - MAP-AND-THEME-NOTES.md
+  - theme-map-inline-verification.json

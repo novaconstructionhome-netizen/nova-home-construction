@@ -1,24 +1,21 @@
-# Activate NOVA's real Send Request form
+# Current enquiry form: stays on the NOVA page
 
-The updated Contact and Free Estimate pages post project details and optional photos to FormSubmit over HTTPS. They do not open an email app. The email destination is info@novahomeconstruction.ca. FormSubmit handles its CAPTCHA and form processing, then returns the visitor to the website's thank-you page. Only a successful provider return reaches that page; the browser does not claim inbox delivery merely because Send was clicked.
+The default form uses FormSubmit's documented JSON AJAX endpoint. It does not submit a native browser form, open a mail app, or redirect to a third-party CAPTCHA or thank-you page. The submit handler prevents navigation, rejects redirects in fetch, and shows known success/error messages inline. Provider activation responses are shown as a delivery-not-ready error rather than a false success. Only an accepted response resets fields. Destination inbox delivery still requires a real mailbox test.
 
-## One-time owner setup
+## Current limits — do not claim these are activated
 
-1. Open the updated preview at https://nova-home-construction.abolmirzai1357.chatgpt.site/free-estimate/ . Use your own business details and a message clearly saying “NOVA form activation test—not a customer enquiry.” Click Send Request and complete any provider security check.
-2. Check info@novahomeconstruction.ca and its spam folder for FormSubmit's activation email. Confirm the destination using the provider's email. Do not share private mailbox credentials or confirmation links in chat.
-3. Submit another clearly labeled test. Confirm the email arrives with the correct name, phone, location, service, message and reply address. If you use photos, test a non-sensitive image too. Success at the provider is not proof of inbox arrival; check the actual mailbox.
-4. Upload the combined website update and test the form at https://novahomeconstruction.ca/free-estimate/ after GitHub Pages deploys. Confirm the thank-you page and attachments work from the domain too. Keep phone and email contact available.
+- There is no live on-page CAPTCHA widget yet. FormSubmit's AJAX spam controls and a honeypot are used; this is not a replacement for a verified on-page challenge.
+- AJAX file uploads are not documented sufficiently by FormSubmit to promise delivery. The default mode sends text details; the page offers a direct email link for photos. It never silently discards selected uploads. Photo controls are enabled only in the verified backend mode below.
+- The previous automated activation attempt was rejected by the provider from this execution environment. No inbox-delivery claim was made. If the inbox has not been activated, complete the provider's activation email and submit a clearly labelled test in your own browser.
 
-## Current verification limits
+## Finish the on-page robot check and photo uploads
 
-Automated desktop/phone tests validate required fields, the consent checkbox, allowed photo types and client-side size limits, correct multipart POST fields, duplicate-submit prevention and the return page, using a simulated provider. They do not send a real customer enquiry. The optional old Cloudflare backend tests are not tests of FormSubmit.
+1. Create/sign in to your Cloudflare account at https://dash.cloudflare.com/ and create a Turnstile widget. Add the real website hostnames. The site key is public; the secret belongs only in server secrets, never in GitHub, a ZIP, page code or chat.
+2. Use the existing backend/README.md to deploy the secure enquiry Worker with its D1 rate-limit store, Turnstile secret and a verified sending service/domain. The original Worker validates tokens server-side, upload signatures, rate limits and allowed origins. It is not activated by the frontend changes alone.
+3. Set NOVA_FORM.workerEndpoint to that deployed HTTPS URL and NOVA_FORM.sitekey to the public site key. Add that exact backend origin to connect-src on Contact and Free Estimate. Include the private preview hostname in the backend's allowed origins only if you want to test there. No wildcard origin or private key is needed in the browser.
+4. With both configured, estimate.js renders the real Turnstile widget in #captcha, requires a token before submission, sends it to the Worker, and enables the original five-photo controls. Language changes reset the challenge. Every token must be verified by the server; merely displaying a widget is not security.
+5. Test invalid/expired tokens, provider failures, upload limits, duplicate clicks and actual email receipt with a non-sensitive photo. The browser should stay on the same page in every case. Existing mocked backend and browser tests do not prove live CAPTCHA verification or inbox delivery.
 
-The owner authorized a setup request. FormSubmit rejected that automated request from the execution environment with HTTP 403 / error 1010. No activation email or inbox delivery was confirmed. A normal browser setup test is still required; if the provider also rejects that, contact its support or configure a different verified form endpoint. Do not claim delivery is working before the mailbox test succeeds.
+No paid accounts, billing, domain verification or account settings have been created or changed automatically.
 
-## Data handling and controls
-
-The form requires name, email, phone, service, description and consent. Optional: location, preferred date, budget and up to five JPG/PNG/WebP files. Separate documented attachment fields are used. Browser limits are 3 MB per file and 6 MB total; they are usability checks, not a server-security boundary. FormSubmit documents a 10 MB combined upload limit and provider-side spam/security controls. CAPTCHA remains enabled and a server-recognized honeypot is included. No private API key is embedded in the site.
-
-FormSubmit states that submission records may be retained for 30 days and files are not retained in its submission archive. Provider/mailbox processing may occur outside Canada. Updated privacy and cookie provider descriptions are included. Legal policy drafts still need owner/legal review; no new legal approval is claimed. Optional Cloudflare/Resend server source remains excluded from the public bundle and is not used by this form.
-
-Sources: https://formsubmit.co/documentation , https://formsubmit.co/help , https://formsubmit.co/privacy.pdf
+Sources: https://formsubmit.co/ajax-documentation , https://formsubmit.co/documentation , https://developers.cloudflare.com/turnstile/get-started/ , https://developers.cloudflare.com/turnstile/get-started/server-side-validation/

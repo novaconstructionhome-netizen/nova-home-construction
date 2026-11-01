@@ -1,0 +1,9 @@
+# Consistent theme, navigation and service-area map
+
+All major page sections use the same #1b1e18 dark base, #d6b77a gold, warm light text and muted green surfaces. The former cream form card and cream service sections now follow that palette. Photos remain their original images. Why NOVA and Reviews appear inside About on desktop and mobile; no separate top-level copies are added.
+
+The interactive coverage map currently uses self-hosted Leaflet 1.9.4 (BSD-2-Clause license included) and OpenStreetMap tiles, with visible attribution. It has 21 approximate community-centre markers, a 68-km planning circle around Calgary and darker shading outside. It is an illustrative service region, not municipal boundaries, an office-location map, or guaranteed availability for every address. Community buttons update the selected marker and the Open in Google Maps link. Mobile touch dragging is disabled to avoid trapping page scrolling; zoom and community controls still work.
+
+This is not a Google Maps tile embed. A custom Google Maps JavaScript map with the same circle requires the owner's Google Cloud project, Maps API activation, billing and a referrer/API-restricted public browser key. No Google charges or account setup were initiated. If you want Google tiles, create the project through https://console.cloud.google.com/google/maps-apis/ and restrict the browser key to the real website hostnames and required Maps API. Do not share private service-account credentials. The map can then be migrated to Google's API using the same public centre/radius/markers. The current open-source map works without those accounts.
+
+On-page email responses are implemented. A real on-page CAPTCHA remains an owner-account setup step; see FORM-ACTIVATION.md. No decorative checkbox or test CAPTCHA key was published as a real security control.

@@ -1,0 +1,37 @@
+{
+  "sitemapPages": 21,
+  "languages": [
+    "en",
+    "fr"
+  ],
+  "viewports": [
+    [
+      1440,
+      900
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      320,
+      568
+    ]
+  ],
+  "layoutLanguageChecksPassed": 126,
+  "uniformMajorSectionBackground": "rgb(27, 30, 24)",
+  "aboutSubmenuAndFontChecksPassed": true,
+  "mapMarkers": 21,
+  "realOpenStreetMapTilesLoaded": true,
+  "inlineProviderResponsesTested": [
+    "activation",
+    "error",
+    "success",
+    "redirect rejection"
+  ],
+  "providerResponsesMocked": true,
+  "realInboxDeliveryVerified": false,
+  "configuredCaptchaModeMockTestPassed": true,
+  "liveCaptchaConfigured": false,
+  "googleMapTilesConfigured": false
+}
