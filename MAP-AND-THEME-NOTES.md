@@ -1,6 +1,6 @@
 # Consistent theme, navigation and service-area map
 
-All major page sections use the same #1b1e18 dark base, #d6b77a gold, warm light text and muted green surfaces. The former cream form card and cream service sections now follow that palette. Photos remain their original images. Why NOVA and Reviews appear inside About on desktop and mobile; no separate top-level copies are added.
+The original contrasting dark-green and warm cream sections have been restored, including the cream enquiry form card. Shared map and confirmation tokens remain scoped to those components. Why NOVA and Reviews remain inside About on desktop and mobile; map and inline form behavior are unchanged.
 
 The interactive coverage map currently uses self-hosted Leaflet 1.9.4 (BSD-2-Clause license included) and OpenStreetMap tiles, with visible attribution. It has 21 approximate community-centre markers, a 68-km planning circle around Calgary and darker shading outside. It is an illustrative service region, not municipal boundaries, an office-location map, or guaranteed availability for every address. Community buttons update the selected marker and the Open in Google Maps link. Mobile touch dragging is disabled to avoid trapping page scrolling; zoom and community controls still work.
 

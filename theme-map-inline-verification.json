@@ -19,7 +19,6 @@
     ]
   ],
   "layoutLanguageChecksPassed": 126,
-  "uniformMajorSectionBackground": "rgb(27, 30, 24)",
   "aboutSubmenuAndFontChecksPassed": true,
   "mapMarkers": 21,
   "realOpenStreetMapTilesLoaded": true,
@@ -33,5 +32,16 @@
   "realInboxDeliveryVerified": false,
   "configuredCaptchaModeMockTestPassed": true,
   "liveCaptchaConfigured": false,
-  "googleMapTilesConfigured": false
+  "googleMapTilesConfigured": false,
+  "colourCorrection": "Original contrasting dark and cream sections restored after owner correction",
+  "restoredContrastVerifiedAt": [
+    [
+      1440,
+      900
+    ],
+    [
+      390,
+      844
+    ]
+  ]
 }
