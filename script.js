@@ -1,7 +1,7 @@
 const motion=matchMedia('(prefers-reduced-motion: reduce)');
 const menu=document.querySelector('.menu'), mobile=document.querySelector('.mobile-menu');
-function closeMenu(){mobile?.classList.remove('open');menu?.setAttribute('aria-expanded','false');menu?.setAttribute('aria-label',window.NovaI18n.t('nav.open'))}
-menu?.addEventListener('click',()=>{mobile.style.top=document.querySelector('.nav').getBoundingClientRect().bottom+'px';const open=mobile.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?window.NovaI18n.t('nav.close'):window.NovaI18n.t('nav.open'))});
+function closeMenu(){mobile?.querySelectorAll('details[open]').forEach(d=>d.open=false);mobile?.classList.remove('open');menu?.setAttribute('aria-expanded','false');menu?.setAttribute('aria-label',window.NovaI18n.t('nav.open'))}
+menu?.addEventListener('click',()=>{mobile.style.top=document.querySelector('.nav').getBoundingClientRect().bottom+'px';const open=mobile.classList.toggle('open');if(!open)mobile.querySelectorAll('details[open]').forEach(d=>d.open=false);menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?window.NovaI18n.t('nav.close'):window.NovaI18n.t('nav.open'))});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){const wasOpen=mobile?.classList.contains('open');closeMenu();if(wasOpen)menu?.focus();document.querySelectorAll('.navitem[data-open]').forEach(n=>{delete n.dataset.open;n.querySelector('button').setAttribute('aria-expanded','false');n.querySelector('button').blur()})}});
 mobile?.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
 let navInput='pointer';

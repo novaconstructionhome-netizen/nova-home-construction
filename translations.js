@@ -807,7 +807,9 @@ window.NOVA_TRANSLATIONS = {
     "enquiry.sentTitle": "Thank you for reaching out.",
     "enquiry.sentText": "Your enquiry was accepted for processing. We will review the project details. For urgent questions, call +1 (825) 288-4475.",
     "privacy.mapProvider": "The service-area map uses OpenStreetMap tiles and the self-hosted Leaflet library. Loading map tiles sends technical request information to the map provider. Selecting Open in Google Maps opens Google’s service, which applies its own privacy practices.",
-    "privacy.mapTitle": "Service-area map"
+    "privacy.mapTitle": "Service-area map",
+    "privacy.guideTitle": "NOVA website guide",
+    "privacy.guideText": "The website information guide answers from published NOVA information in your browser and does not store your conversation across visits. If a live AI connection is enabled, your question is sent to our assistant backend and its AI provider to generate an answer. Do not share sensitive information. AI answers may be inaccurate and are not quotes or bookings. Provider data policies apply."
   },
   "fr": {
     "t_e0ee3743702b": "À propos de NOVA | Nova Home Construction",
@@ -1617,6 +1619,8 @@ window.NOVA_TRANSLATIONS = {
     "enquiry.sentTitle": "Merci de nous avoir contactés.",
     "enquiry.sentText": "Votre demande a été acceptée pour traitement. Nous examinerons les détails du projet. Pour toute question urgente, appelez le +1 (825) 288-4475.",
     "privacy.mapProvider": "La carte utilise les tuiles OpenStreetMap et la bibliothèque Leaflet auto-hébergée. Le chargement transmet des renseignements techniques au fournisseur. Le lien Google Maps ouvre le service Google, régi par ses propres pratiques de confidentialité.",
-    "privacy.mapTitle": "Carte de la zone de service"
+    "privacy.mapTitle": "Carte de la zone de service",
+    "privacy.guideTitle": "Guide du site NOVA",
+    "privacy.guideText": "Le guide répond à partir des informations publiées dans votre navigateur, sans conserver la conversation entre les visites. Si une connexion IA est activée, votre question est envoyée au serveur et au fournisseur IA pour générer une réponse. Évitez les renseignements sensibles. Les réponses peuvent être inexactes et ne sont ni des devis ni des réservations. Les politiques du fournisseur s’appliquent."
   }
 };

@@ -1,0 +1,35 @@
+[
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "idleStops": true,
+    "mobileHeightStable": false,
+    "stackedAbout": false,
+    "guideAndLanguage": true,
+    "untrustedTextSafe": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "idleStops": true,
+    "mobileHeightStable": true,
+    "stackedAbout": true,
+    "guideAndLanguage": true,
+    "untrustedTextSafe": true
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "idleStops": true,
+    "mobileHeightStable": true,
+    "stackedAbout": true,
+    "guideAndLanguage": true,
+    "untrustedTextSafe": true
+  }
+]

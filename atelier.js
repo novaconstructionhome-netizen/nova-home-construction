@@ -26,7 +26,7 @@ const toolPlan=[{"name":"box","stage":0,"x":-0.8,"z":3.8,"metres":0.68,"side":-1
 const toolBodies={nailer:{height:.18,depth:.35},timber:{height:.15,depth:1.3},pipes:{height:.18,depth:1.2},tote:{height:.38,depth:.4},plaster:{height:.40,depth:.36},light:{height:.45,depth:.3},drill:{height:.18,depth:.55},vacuum:{height:.6,depth:.6},saw:{height:.55,depth:.65},cases:{height:.65,depth:.45},compressor:{height:.55,depth:.5},lead:{height:.07,depth:.6},knives:{height:.18,depth:.85},box:{height:.4,depth:.45},tripod:{height:1.65,depth:.65},ladder:{height:1.8,depth:.85}};
 const furnitureParts=[{name:'rug',points:rect(25,680,1511,220),delay:0},{name:'sofa',points:rect(365,495,900,270),delay:.04},{name:'table',points:rect(490,460,385,370),delay:.10},{name:'chair',points:rect(1225,530,311,315),delay:.08},{name:'stools',points:rect(20,480,290,275),delay:.05},{name:'lamp',points:rect(1360,350,176,440),delay:.13}];
 const images=new Map(),bases=[],layers=[],insulationParts=[],metrics={draws:0,totalMs:0,maxMs:0};
-let view="living";
+let view="living",geometryTop=0,geometryHeight=1,viewportWidth=-1,resizeFrame=0;
 let width=1,height=1,dpr=1,ready=false,raf=0,last=-1,lastT=-1,active=true,position=0;
 const path=points=>{const p=new Path2D();points.forEach(([x,y],i)=>i?p.lineTo(x,y):p.moveTo(x,y));p.closePath();return p};
 function surface(w,h){const c=document.createElement('canvas');c.width=w;c.height=h;return c}
@@ -38,9 +38,17 @@ async function load(key,url){const image=new Image();image.decoding='async';imag
  images.set(key,result);return result}
 
 function description(stage){scene.querySelector('.atelier-label').textContent=I.t('atelier.stage'+stage);scene.querySelector('.atelier-hint').textContent=I.t('atelier.change'+stage)}
-function resize(){width=scene.clientWidth;height=scene.querySelector('.atelier-stage').clientHeight;dpr=Math.min(devicePixelRatio||1,innerWidth<900?1.5:1.5);canvas.width=Math.round(width*dpr);canvas.height=Math.round(height*dpr);lastT=-1;request()}
+function resize(){
+ const stage=scene.querySelector('.atelier-stage'),nextWidth=scene.clientWidth,mobile=nextWidth<900||matchMedia('(pointer:coarse)').matches;
+ // Browser-toolbar height changes on phones must not resize the pinned scene mid-scroll.
+ if(mobile){if(nextWidth!==viewportWidth){scene.style.removeProperty('--atelier-viewport');scene.style.setProperty('--atelier-viewport',stage.clientHeight+'px')}}else scene.style.removeProperty('--atelier-viewport');
+ viewportWidth=nextWidth;const nextHeight=stage.clientHeight,nextDpr=Math.min(devicePixelRatio||1,1.5);
+ const pixelsW=Math.round(nextWidth*nextDpr),pixelsH=Math.round(nextHeight*nextDpr);
+ if(canvas.width!==pixelsW||canvas.height!==pixelsH){width=nextWidth;height=nextHeight;dpr=nextDpr;canvas.width=pixelsW;canvas.height=pixelsH;lastT=-1}
+ geometryTop=scene.getBoundingClientRect().top+scrollY;geometryHeight=scene.offsetHeight;request();
+}
 function request(){if(!raf&&ready&&active)raf=requestAnimationFrame(render)}
-function measure(){if(!ready)return;const box=scene.getBoundingClientRect();position=reduced.matches?6:clamp(-box.top/Math.max(1,scene.offsetHeight-height))*6;request()}
+function measure(){if(!ready)return;position=reduced.matches?6:clamp((scrollY-geometryTop)/Math.max(1,geometryHeight-height))*6;request()}
 function configure(){scene.classList.toggle('is-ready',!reduced.matches);lastT=-1;resize();measure()}
 function drawImage(image,x=0,y=0,w=W,h=H){ctx.drawImage(image,x,y,w,h)}
 function drawPart(part,value){if(value<=0)return;ctx.save();if(value<1){ctx.beginPath();ctx.rect(part.x,part.y+part.h*(1-value),part.w,part.h*value);ctx.clip()}drawImage(part.image,part.x,part.y,part.w,part.h);ctx.restore()}
@@ -130,7 +138,7 @@ async function prepare(){
  ready=true;scene.classList.add('has-world');configure();measure();
 }
 buttons.forEach(button=>button.addEventListener('click',()=>{if(reduced.matches||!ready)return;scrollTo({top:scene.getBoundingClientRect().top+scrollY+(scene.offsetHeight-height)*Number(button.dataset.chapter)/6,behavior:'smooth'})}));
-addEventListener('scroll',measure,{passive:true});addEventListener('resize',()=>{resize();measure()},{passive:true});reduced.addEventListener('change',configure);document.addEventListener('nova:language',()=>description(Math.max(0,last)));
+addEventListener('scroll',measure,{passive:true});addEventListener('resize',()=>{if(!resizeFrame)resizeFrame=requestAnimationFrame(()=>{resizeFrame=0;resize();measure()})},{passive:true});document.fonts?.ready.then(()=>{resize();measure()});reduced.addEventListener('change',configure);document.addEventListener('nova:language',()=>description(Math.max(0,last)));
 scene.querySelectorAll('[data-room-view]').forEach(button=>button.addEventListener('click',()=>{
  view=button.dataset.roomView;scene.dataset.roomView=view;scene.querySelectorAll('[data-room-view]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));lastT=-1;request();
 }));

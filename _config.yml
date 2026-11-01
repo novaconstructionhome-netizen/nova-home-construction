@@ -34,3 +34,5 @@ exclude:
   - navigation-form-verification.json
   - MAP-AND-THEME-NOTES.md
   - theme-map-inline-verification.json
+  - ASSISTANT-SETUP.md
+  - mobile-assistant-verification.json
