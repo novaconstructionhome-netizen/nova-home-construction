@@ -1,0 +1,388 @@
+{
+  "browserChecks": [
+    {
+      "width": 1440,
+      "route": "renovation-planning-calgary/",
+      "language": "en",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 1440,
+      "route": "renovation-planning-calgary/",
+      "language": "fr",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 1440,
+      "route": "services/basement-development/",
+      "language": "en",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 1440,
+      "route": "services/basement-development/",
+      "language": "fr",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 1440,
+      "route": "services/bathroom-renovations/",
+      "language": "en",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 1440,
+      "route": "services/bathroom-renovations/",
+      "language": "fr",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 1440,
+      "route": "services/decks/",
+      "language": "en",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 1440,
+      "route": "services/decks/",
+      "language": "fr",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 1440,
+      "route": "services/doors/",
+      "language": "en",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 1440,
+      "route": "services/doors/",
+      "language": "fr",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 1440,
+      "route": "services/fences/",
+      "language": "en",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 1440,
+      "route": "services/fences/",
+      "language": "fr",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 1440,
+      "route": "services/flooring/",
+      "language": "en",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 1440,
+      "route": "services/flooring/",
+      "language": "fr",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 1440,
+      "route": "services/kitchen-renovations/",
+      "language": "en",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 1440,
+      "route": "services/kitchen-renovations/",
+      "language": "fr",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 1440,
+      "route": "services/painting/",
+      "language": "en",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 1440,
+      "route": "services/painting/",
+      "language": "fr",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 390,
+      "route": "renovation-planning-calgary/",
+      "language": "en",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 390,
+      "route": "renovation-planning-calgary/",
+      "language": "fr",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 390,
+      "route": "services/basement-development/",
+      "language": "en",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 390,
+      "route": "services/basement-development/",
+      "language": "fr",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 390,
+      "route": "services/bathroom-renovations/",
+      "language": "en",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 390,
+      "route": "services/bathroom-renovations/",
+      "language": "fr",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 390,
+      "route": "services/decks/",
+      "language": "en",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 390,
+      "route": "services/decks/",
+      "language": "fr",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 390,
+      "route": "services/doors/",
+      "language": "en",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 390,
+      "route": "services/doors/",
+      "language": "fr",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 390,
+      "route": "services/fences/",
+      "language": "en",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 390,
+      "route": "services/fences/",
+      "language": "fr",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 390,
+      "route": "services/flooring/",
+      "language": "en",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 390,
+      "route": "services/flooring/",
+      "language": "fr",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 390,
+      "route": "services/kitchen-renovations/",
+      "language": "en",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 390,
+      "route": "services/kitchen-renovations/",
+      "language": "fr",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 390,
+      "route": "services/painting/",
+      "language": "en",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 390,
+      "route": "services/painting/",
+      "language": "fr",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 320,
+      "route": "renovation-planning-calgary/",
+      "language": "en",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 320,
+      "route": "renovation-planning-calgary/",
+      "language": "fr",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 320,
+      "route": "services/basement-development/",
+      "language": "en",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 320,
+      "route": "services/basement-development/",
+      "language": "fr",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 320,
+      "route": "services/bathroom-renovations/",
+      "language": "en",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 320,
+      "route": "services/bathroom-renovations/",
+      "language": "fr",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 320,
+      "route": "services/decks/",
+      "language": "en",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 320,
+      "route": "services/decks/",
+      "language": "fr",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 320,
+      "route": "services/doors/",
+      "language": "en",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 320,
+      "route": "services/doors/",
+      "language": "fr",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 320,
+      "route": "services/fences/",
+      "language": "en",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 320,
+      "route": "services/fences/",
+      "language": "fr",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 320,
+      "route": "services/flooring/",
+      "language": "en",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 320,
+      "route": "services/flooring/",
+      "language": "fr",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 320,
+      "route": "services/kitchen-renovations/",
+      "language": "en",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 320,
+      "route": "services/kitchen-renovations/",
+      "language": "fr",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 320,
+      "route": "services/painting/",
+      "language": "en",
+      "overflow": false,
+      "translations": true
+    },
+    {
+      "width": 320,
+      "route": "services/painting/",
+      "language": "fr",
+      "overflow": false,
+      "translations": true
+    }
+  ],
+  "canonicalPages": 22,
+  "sitemapMatches": true,
+  "newFaqAnswers": 16,
+  "newGuide": "/renovation-planning-calgary/",
+  "noNewRuntimeDependencies": true,
+  "physicalDevicesTested": false
+}

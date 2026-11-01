@@ -1,0 +1,231 @@
+{
+  "browserChecks": [
+    {
+      "width": 1440,
+      "route": "free-estimate/",
+      "language": "en",
+      "layout": true
+    },
+    {
+      "width": 1440,
+      "route": "free-estimate/",
+      "language": "fr",
+      "layout": true
+    },
+    {
+      "width": 1440,
+      "route": "contact/",
+      "language": "en",
+      "layout": true
+    },
+    {
+      "width": 1440,
+      "route": "contact/",
+      "language": "fr",
+      "layout": true
+    },
+    {
+      "width": 1440,
+      "route": "why-choose-us/",
+      "language": "en",
+      "layout": true
+    },
+    {
+      "width": 1440,
+      "route": "why-choose-us/",
+      "language": "fr",
+      "layout": true
+    },
+    {
+      "width": 1024,
+      "route": "free-estimate/",
+      "language": "en",
+      "layout": true
+    },
+    {
+      "width": 1024,
+      "route": "free-estimate/",
+      "language": "fr",
+      "layout": true
+    },
+    {
+      "width": 1024,
+      "route": "contact/",
+      "language": "en",
+      "layout": true
+    },
+    {
+      "width": 1024,
+      "route": "contact/",
+      "language": "fr",
+      "layout": true
+    },
+    {
+      "width": 1024,
+      "route": "why-choose-us/",
+      "language": "en",
+      "layout": true
+    },
+    {
+      "width": 1024,
+      "route": "why-choose-us/",
+      "language": "fr",
+      "layout": true
+    },
+    {
+      "width": 390,
+      "route": "free-estimate/",
+      "language": "en",
+      "layout": true
+    },
+    {
+      "width": 390,
+      "route": "free-estimate/",
+      "language": "fr",
+      "layout": true
+    },
+    {
+      "width": 390,
+      "route": "contact/",
+      "language": "en",
+      "layout": true
+    },
+    {
+      "width": 390,
+      "route": "contact/",
+      "language": "fr",
+      "layout": true
+    },
+    {
+      "width": 390,
+      "route": "why-choose-us/",
+      "language": "en",
+      "layout": true
+    },
+    {
+      "width": 390,
+      "route": "why-choose-us/",
+      "language": "fr",
+      "layout": true
+    },
+    {
+      "width": 320,
+      "route": "free-estimate/",
+      "language": "en",
+      "layout": true
+    },
+    {
+      "width": 320,
+      "route": "free-estimate/",
+      "language": "fr",
+      "layout": true
+    },
+    {
+      "width": 320,
+      "route": "contact/",
+      "language": "en",
+      "layout": true
+    },
+    {
+      "width": 320,
+      "route": "contact/",
+      "language": "fr",
+      "layout": true
+    },
+    {
+      "width": 320,
+      "route": "why-choose-us/",
+      "language": "en",
+      "layout": true
+    },
+    {
+      "width": 320,
+      "route": "why-choose-us/",
+      "language": "fr",
+      "layout": true
+    }
+  ],
+  "providerSubmission": "mocked only",
+  "multipartAttachments": true,
+  "noRealEmailSentByBrowserTests": true,
+  "reducedMotion": true,
+  "finalMobileChecks": [
+    {
+      "width": 390,
+      "route": "free-estimate/",
+      "language": "en",
+      "layout": true
+    },
+    {
+      "width": 390,
+      "route": "free-estimate/",
+      "language": "fr",
+      "layout": true
+    },
+    {
+      "width": 390,
+      "route": "contact/",
+      "language": "en",
+      "layout": true
+    },
+    {
+      "width": 390,
+      "route": "contact/",
+      "language": "fr",
+      "layout": true
+    },
+    {
+      "width": 390,
+      "route": "why-choose-us/",
+      "language": "en",
+      "layout": true
+    },
+    {
+      "width": 390,
+      "route": "why-choose-us/",
+      "language": "fr",
+      "layout": true
+    },
+    {
+      "width": 320,
+      "route": "free-estimate/",
+      "language": "en",
+      "layout": true
+    },
+    {
+      "width": 320,
+      "route": "free-estimate/",
+      "language": "fr",
+      "layout": true
+    },
+    {
+      "width": 320,
+      "route": "contact/",
+      "language": "en",
+      "layout": true
+    },
+    {
+      "width": 320,
+      "route": "contact/",
+      "language": "fr",
+      "layout": true
+    },
+    {
+      "width": 320,
+      "route": "why-choose-us/",
+      "language": "en",
+      "layout": true
+    },
+    {
+      "width": 320,
+      "route": "why-choose-us/",
+      "language": "fr",
+      "layout": true
+    }
+  ],
+  "dateFieldSizingFixed": true,
+  "activationAttempt": {
+    "httpStatus": 403,
+    "emailDeliveryConfirmed": false
+  }
+}

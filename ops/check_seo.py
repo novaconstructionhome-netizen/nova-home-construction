@@ -19,7 +19,7 @@ class Page(HTMLParser):
 for f in root.rglob('*.html'):
  if any(x in f.parts for x in ['public-build','.git']):continue
  s=f.read_text()
- if '<main' not in s or f.name=='404.html':continue
+ if '<main' not in s or f.name=='404.html' or 'content="noindex,follow"' in s:continue
  p=Page();p.feed(s);assert len(p.canonical)==1,(f,'canonical');url=p.canonical[0];assert url.startswith(origin+'/');assert url not in pages,(f,'duplicate canonical');pages[url]=f
  assert len(p.schema)==1,(f,'schema');raw=p.schema[0];data=json.loads(raw);digest=base64.b64encode(hashlib.sha256(raw.encode()).digest()).decode();assert "'sha256-"+digest+"'" in p.csp,(f,'CSP schema hash')
  assert 'aggregateRating' not in data and 'aggregateRating' not in raw and '"@type":"Review"' not in raw

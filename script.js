@@ -4,8 +4,18 @@ function closeMenu(){mobile?.classList.remove('open');menu?.setAttribute('aria-e
 menu?.addEventListener('click',()=>{mobile.style.top=document.querySelector('.nav').getBoundingClientRect().bottom+'px';const open=mobile.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?window.NovaI18n.t('nav.close'):window.NovaI18n.t('nav.open'))});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){const wasOpen=mobile?.classList.contains('open');closeMenu();if(wasOpen)menu?.focus();document.querySelectorAll('.navitem[data-open]').forEach(n=>{delete n.dataset.open;n.querySelector('button').setAttribute('aria-expanded','false');n.querySelector('button').blur()})}});
 mobile?.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
-document.querySelectorAll('.navitem').forEach((n,i)=>{const b=n.querySelector('button'),d=n.querySelector('.dropdown');d.id='nav-dropdown-'+i;b.setAttribute('aria-controls',d.id);b.setAttribute('aria-expanded','false');b.addEventListener('click',()=>{const open=!n.hasAttribute('data-open');document.querySelectorAll('.navitem[data-open]').forEach(x=>{delete x.dataset.open;x.querySelector('button').setAttribute('aria-expanded','false')});if(open)n.dataset.open='';b.setAttribute('aria-expanded',String(open))})});
-document.addEventListener('click',e=>{if(!e.target.closest('.navitem'))document.querySelectorAll('.navitem[data-open]').forEach(n=>{delete n.dataset.open;n.querySelector('button').setAttribute('aria-expanded','false')})});
+let navInput='pointer';
+addEventListener('keydown',e=>{if(e.key==='Tab')navInput='keyboard'});addEventListener('pointerdown',()=>{navInput='pointer'},{passive:true});
+const navItems=[...document.querySelectorAll('.navitem')];
+function closeDropdowns(except){navItems.forEach(n=>{if(n!==except){delete n.dataset.open;n.querySelector('button')?.setAttribute('aria-expanded','false')}})}
+navItems.forEach((n,i)=>{const b=n.querySelector('button'),d=n.querySelector('.dropdown');if(!b||!d)return;d.id='nav-dropdown-'+i;b.type='button';b.setAttribute('aria-controls',d.id);b.setAttribute('aria-expanded','false');
+ const open=()=>{closeDropdowns(n);n.dataset.open='';b.setAttribute('aria-expanded','true')};
+ n.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){navInput='pointer';open()}});
+ n.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'&&navInput!=='keyboard'){delete n.dataset.open;b.setAttribute('aria-expanded','false')}});
+ n.addEventListener('focusin',()=>{if(navInput==='keyboard')open()});n.addEventListener('focusout',e=>{if(!n.contains(e.relatedTarget)){delete n.dataset.open;b.setAttribute('aria-expanded','false')}});
+ b.addEventListener('click',e=>{if(e.detail>0&&matchMedia('(hover:hover) and (pointer:fine)').matches){open();return}const was=n.hasAttribute('data-open');closeDropdowns();if(!was)open()});
+});
+document.addEventListener('click',e=>{if(!e.target.closest('.navitem'))closeDropdowns()});
 const nav=document.querySelector('.nav'),hero=document.querySelector('.hero-bg');let ticking=false;
 function updateScroll(){nav?.classList.toggle('is-scrolled',scrollY>35);if(hero&&!motion.matches&&scrollY<innerHeight)hero.style.setProperty('--hero-shift',Math.min(scrollY*.12,100)+'px');ticking=false}
 addEventListener('scroll',()=>{if(!ticking){requestAnimationFrame(updateScroll);ticking=true}},{passive:true});updateScroll();
