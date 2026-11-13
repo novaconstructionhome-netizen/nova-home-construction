@@ -1,0 +1,24 @@
+{
+  "repository": "https://github.com/Illyism/seo-skills",
+  "commit": "3bf48be44675c5595e082f47bf162c4280ca0bbf",
+  "skills": [
+    "intro",
+    "scribiz",
+    "blitz-copy",
+    "understand-customers",
+    "customer-journey",
+    "diff-marketing",
+    "ai-seo-report",
+    "aiseotracker",
+    "awesome-tools",
+    "blitz-seo",
+    "block-ai-scrapers",
+    "blog-refresher",
+    "content-coverage",
+    "directory-submissions",
+    "linkdr",
+    "seo-autopilot",
+    "seo-title-optimization"
+  ],
+  "installation": "Markdown workflows only; no MCP configuration or executable installer run"
+}
