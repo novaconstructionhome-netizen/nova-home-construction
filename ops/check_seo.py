@@ -6,9 +6,11 @@ import json,re,hashlib,base64,xml.etree.ElementTree as ET
 from urllib.robotparser import RobotFileParser
 root=Path(__file__).resolve().parents[1];origin='https://novahomeconstruction.ca';errors=[];pages={};titles=[]
 class Page(HTMLParser):
- def __init__(self):super().__init__(convert_charrefs=True);self.canonical=[];self.csp='';self.schema=[];self.read=False;self.raw=''
+ def __init__(self):super().__init__(convert_charrefs=True);self.canonical=[];self.csp='';self.schema=[];self.read=False;self.raw='';self.social={};self.robots=''
  def handle_starttag(self,tag,attrs):
   a=dict(attrs)
+  if tag=='meta' and a.get('property','').startswith('og:'):self.social[a['property']]=a.get('content','')
+  if tag=='meta' and a.get('name')=='robots':self.robots=a.get('content','')
   if tag=='link' and a.get('rel')=='canonical':self.canonical.append(a.get('href'))
   if tag=='meta' and a.get('http-equiv','').lower()=='content-security-policy':self.csp=a.get('content','')
   if tag=='script' and a.get('type')=='application/ld+json':self.read=True;self.raw=''
@@ -20,7 +22,10 @@ for f in root.rglob('*.html'):
  if any(x in f.parts for x in ['public-build','.git']):continue
  s=f.read_text()
  if '<main' not in s or f.name=='404.html' or 'content="noindex,follow"' in s:continue
- p=Page();p.feed(s);assert len(p.canonical)==1,(f,'canonical');url=p.canonical[0];assert url.startswith(origin+'/');assert url not in pages,(f,'duplicate canonical');pages[url]=f
+ p=Page();p.feed(s);assert 'noindex' not in p.robots,(f,'production page unintentionally noindexed');assert len(p.canonical)==1,(f,'canonical');url=p.canonical[0];assert url.startswith(origin+'/');assert url not in pages,(f,'duplicate canonical');pages[url]=f
+ assert p.social.get('og:url')==url,(f,'social canonical mismatch')
+ assert p.social.get('og:title') and p.social.get('og:description'),(f,'missing social copy')
+ assert p.social.get('og:image','').startswith(origin+'/'),(f,'untrusted social image origin')
  assert len(p.schema)==1,(f,'schema');raw=p.schema[0];data=json.loads(raw);digest=base64.b64encode(hashlib.sha256(raw.encode()).digest()).decode();assert "'sha256-"+digest+"'" in p.csp,(f,'CSP schema hash')
  assert 'aggregateRating' not in data and 'aggregateRating' not in raw and '"@type":"Review"' not in raw
  assert 'translations.js?v=' in s,(f,'translation version');title=re.search(r'<title[^>]*>(.*?)</title>',s,re.S).group(1);assert title not in titles,(f,'duplicate title');titles.append(title)

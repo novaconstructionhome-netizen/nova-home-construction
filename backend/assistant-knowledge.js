@@ -87,8 +87,8 @@ export default [
       "combien",
       "gratuit"
     ],
-    "en": "You can request a free project estimate. Pricing depends on the existing conditions, scope, materials and any trade work. I cannot give a firm price here. Send the project location, approximate measurements and the changes you want to discuss with NOVA.",
-    "fr": "Vous pouvez demander une estimation gratuite. Le prix dépend de l’état existant, des travaux, des matériaux et des métiers spécialisés. Je ne peux pas donner de prix ferme ici. Précisez le lieu, les mesures approximatives et vos objectifs à NOVA.",
+    "en": "Basement renovations start at $9,999 CAD. This is a starting price, not a fixed quote for every basement. Final pricing may be higher depending on size, existing conditions, materials and agreed scope. Request a project-specific written estimate from NOVA. You can request a free project estimate. Pricing depends on the existing conditions, scope, materials and any trade work. I cannot give a firm price here. Send the project location, approximate measurements and the changes you want to discuss with NOVA.",
+    "fr": "La rénovation de sous-sol commence à 9 999 $ CA. Il s’agit d’un prix de départ, et non d’un devis fixe pour tous les sous-sols. Le prix final peut être plus élevé selon la superficie, les conditions existantes, les matériaux et les travaux convenus. Demandez un devis écrit à NOVA. Vous pouvez demander une estimation gratuite. Le prix dépend de l’état existant, des travaux, des matériaux et des métiers spécialisés. Je ne peux pas donner de prix ferme ici. Précisez le lieu, les mesures approximatives et vos objectifs à NOVA.",
     "url": "/free-estimate/",
     "label": [
       "Request a free estimate",
@@ -209,8 +209,8 @@ export default [
       "temoignage",
       "note client"
     ],
-    "en": "The review section currently labels its comments as sample reviews, not actual customer testimonials. You can also look through NOVA’s project gallery and discuss relevant work directly with the team.",
-    "fr": "La section des avis indique que ses commentaires sont des exemples, pas de vrais témoignages clients. Consultez également la galerie de projets et discutez des travaux pertinents avec l’équipe.",
+    "en": "Verified customer testimonials are not published on this site yet. Explore the project gallery and contact NOVA to discuss relevant work.",
+    "fr": "Aucun témoignage client vérifié n’est encore publié sur ce site. Explorez la galerie et contactez NOVA pour discuter de travaux pertinents.",
     "url": "/projects/",
     "label": [
       "View projects",

@@ -1,0 +1,27 @@
+name: Website security and search checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  website:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Test optional assistant request guards (mocked, no API calls)
+        run: node backend/assistant.test.js
+      - name: Check content and translations
+        run: python ops/check_content.py
+      - name: Check search metadata and crawler access
+        run: python ops/check_seo.py
+      - name: Build only public files
+        run: python ops/build_public.py
+      - name: Check browser policy and private-file exclusions
+        run: python ops/check_security.py

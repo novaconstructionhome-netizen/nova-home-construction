@@ -1,0 +1,7 @@
+/* Small motion refinements; original NOVA layout, colours and imagery preserved. */
+.reveal{transition:opacity .55s cubic-bezier(.2,.65,.3,1),transform .65s cubic-bezier(.2,.65,.3,1)}
+.reveal.pending{transform:translateY(16px)}
+@media(hover:hover) and (pointer:fine){.home-grid a:before{transition:transform .7s cubic-bezier(.2,.65,.3,1)}.home-grid a:hover:before{transform:scale(1.025)}.feature-photo img{transition:transform .7s cubic-bezier(.2,.65,.3,1)}.feature-photo:hover img{transform:scale(1.02)}}
+.navitem>.dropdown{transition:opacity .2s ease,transform .2s ease,visibility .2s}.navitem:not([data-open])>.dropdown{transform:translateY(4px)}
+.nova-review-window.is-offscreen .nova-review-track{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){.reveal,.home-grid a:before,.feature-photo img,.navitem>.dropdown{transition:none!important}.reveal.pending{opacity:1;transform:none}}

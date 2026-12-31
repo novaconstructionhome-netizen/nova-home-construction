@@ -10,7 +10,8 @@ const targets=[...document.querySelectorAll('a.estimate,a.button[href*="free-est
 const cursor=document.createElement('span');cursor.className='construction-pointer';cursor.setAttribute('aria-hidden','true');document.body.append(cursor);
 let x=-1000,y=-1000,queued=false;
 function render(){queued=false;let nearest=null,nearestDistance=130;
- for(const target of targets){const r=target.button.getBoundingClientRect();if(!r.width||r.bottom<0||r.top>innerHeight){target.button.style.setProperty('--strand-power','0');continue}
+ const rectangles=targets.map(target=>target.button.getBoundingClientRect());
+ for(const [index,target] of targets.entries()){const r=rectangles[index];if(!r.width||r.bottom<0||r.top>innerHeight){target.button.style.setProperty('--strand-power','0');continue}
   const dx=Math.max(r.left-x,0,x-r.right),dy=Math.max(r.top-y,0,y-r.bottom),distance=Math.hypot(dx,dy);const power=Math.max(0,1-distance/125);
   target.button.style.setProperty('--strand-power',String(power));if(!power)continue;
   const px=x-r.left+140,py=y-r.top+120,w=r.width,h=r.height;

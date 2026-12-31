@@ -36,3 +36,9 @@ exclude:
   - theme-map-inline-verification.json
   - ASSISTANT-SETUP.md
   - mobile-assistant-verification.json
+  - .agents
+  - skills
+  - SEARCH-IMPROVEMENTS.md
+  - TYPOGRAPHY-TOUCHUPS.md
+  - FINAL-SECURITY-SEO-REVIEW.md
+  - SECURITY-VERIFICATION.json

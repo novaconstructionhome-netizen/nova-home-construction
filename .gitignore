@@ -1,0 +1,12 @@
+# Local secrets and build output must never be committed.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+node_modules/
+public-build/
+.wrangler/
+.DS_Store
